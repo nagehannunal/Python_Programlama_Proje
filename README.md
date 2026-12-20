@@ -22,7 +22,7 @@ Projede kullanılan veri seti: https://www.kaggle.com/datasets/ammarnassanalhaja
 - **toplu_test.py:** Birden fazla görüntünün doluluk oranlarının hesaplanması.
 - **ver_seti_kontrolu.py:** Veri setindeki dosya ve klasörlerin incelenmesi.
   
-  ##Uygulama Görüntüleri:
+## Uygulama Görüntüleri:
 
 <img width="793" height="792" alt="Ekran görüntüsü 2026-12-20 162926" src="https://github.com/user-attachments/assets/a4abfd45-ff3c-41ed-afcd-cabfd39b01c3" />
 
