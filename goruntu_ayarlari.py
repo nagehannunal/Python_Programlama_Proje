@@ -1,4 +1,3 @@
-
 import cv2
 
 image = cv2.imread("veri_seti/train/" + "2012-09-11_15_16_58_jpg.rf.61d961a86c9a16694403dfcb72cd450c.jpg")
