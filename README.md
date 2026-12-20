@@ -15,13 +15,10 @@ Projede kullanılan veri seti: https://www.kaggle.com/datasets/ammarnassanalhaja
 - Birden fazla görüntü üzerinde toplu doluluk analizi yapılması
 
 ## Proje Dosyaları
-main.py  Ana uygulama ve otopark doluluk analizi 
 
-bos_dolu_tespiti.py: Boş ve dolu park alanlarının sayılması 
-
-goruntu_ayarlari.py: Gri tonlama ve bulanıklaştırma işlemlerinin denenmesi 
-
-toplu_test.py: Birden fazla görüntünün doluluk oranlarının hesaplanması 
-
-ver_seti_kontrolu.py: Veri setindeki dosya ve klasörlerin incelenmesi 
+- **main.py:** Ana uygulama ve otopark doluluk analizi.
+- **bos_dolu_tespiti.py:** Boş ve dolu park alanlarının sayılması.
+- **goruntu_ayarlari.py:** Gri tonlama ve bulanıklaştırma işlemlerinin denenmesi.
+- **toplu_test.py:** Birden fazla görüntünün doluluk oranlarının hesaplanması.
+- **ver_seti_kontrolu.py:** Veri setindeki dosya ve klasörlerin incelenmesi.
 
