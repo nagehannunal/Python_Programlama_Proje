@@ -1,4 +1,3 @@
-
 import cv2
 import json
 import os
@@ -97,4 +96,89 @@ for nesne in veri["annotations"]:
             renk,
             2
         )
+
+toplam_alan = dolu_sayisi + bos_sayisi
+
+if toplam_alan > 0:
+    doluluk = (dolu_sayisi / toplam_alan) * 100
+else:
+    doluluk = 0
+
+cv2.rectangle(
+    goruntu,
+    (0, 0),
+    (goruntu.shape[1], 100),
+    (30, 30, 30),
+    -1
+)
+
+cv2.putText(
+    goruntu,
+    "PARKING OCCUPANCY SYSTEM",
+    (10, 25),
+    cv2.FONT_HERSHEY_SIMPLEX,
+    0.6,
+    (255, 255, 255),
+    2
+)
+
+cv2.putText(
+    goruntu,
+    f"Total: {toplam_alan}",
+    (10, 55),
+    cv2.FONT_HERSHEY_SIMPLEX,
+    0.5,
+    (255, 255, 255),
+    1
+)
+
+cv2.putText(
+    goruntu,
+    f"Occupied: {dolu_sayisi}",
+    (180, 55),
+    cv2.FONT_HERSHEY_SIMPLEX,
+    0.5,
+    (0, 0, 255),
+    2
+)
+
+cv2.putText(
+    goruntu,
+    f"Empty: {bos_sayisi}",
+    (370, 55),
+    cv2.FONT_HERSHEY_SIMPLEX,
+    0.5,
+    (0, 255, 0),
+    2
+)
+
+cv2.putText(
+    goruntu,
+    f"Occupancy: %{doluluk:.2f}",
+    (10, 85),
+    cv2.FONT_HERSHEY_SIMPLEX,
+    0.6,
+    (255, 255, 255),
+    2
+)
+
+os.makedirs("fotograflar", exist_ok=True)
+
+sonuc_yolu = "fotograflar/yuklenen_fotograf_sonuc.jpg"
+
+cv2.imwrite(sonuc_yolu, goruntu)
+
+cv2.imshow("Otopark Doluluk Analizi", goruntu)
+
+cv2.waitKey(0)
+cv2.destroyAllWindows()
+
+print("\nOTOPARK ANALİZ SONUCU")
+print("-------------------------")
+print("Seçilen fotoğraf:", goruntu_adi)
+print("Toplam alan:", toplam_alan)
+print("Dolu alan:", dolu_sayisi)
+print("Boş alan:", bos_sayisi)
+print("Doluluk oranı: %", round(doluluk, 2))
+print("Sonuç kaydedildi:", sonuc_yolu)
 
