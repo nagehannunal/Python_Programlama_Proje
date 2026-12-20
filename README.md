@@ -25,8 +25,7 @@ Projede kullanılan veri seti: https://www.kaggle.com/datasets/ammarnassanalhaja
 ## Uygulama Görüntüleri:
 
 <img width="793" height="792" alt="Ekran görüntüsü 2026-12-20 162926" src="https://github.com/user-attachments/assets/a4abfd45-ff3c-41ed-afcd-cabfd39b01c3" />
-
-
+<br> <br>
 <img width="792" height="795" alt="Ekran görüntüsü 2026-12-20 162251" src="https://github.com/user-attachments/assets/95dd68e1-9b8c-4d71-9a96-504cb78ab0cc" />
 
 
